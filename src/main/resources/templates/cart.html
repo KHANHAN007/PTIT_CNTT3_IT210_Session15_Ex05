@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Giỏ hàng</h2>
+
+<form action="/voucher/apply" method="post">
+    <input type="text" name="code" placeholder="Nhập voucher">
+    <button>Áp dụng</button>
+</form>
+
+<h3 th:if="${message}" th:text="${message}"></h3>
+<h3 th:if="${error}" th:text="${error}" style="color:red"></h3>
+
+</body>
+</html>
